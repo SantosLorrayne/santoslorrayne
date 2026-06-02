@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Lorrayne Santos
 
-**`Future Dev`**
+**`Future QA`**
 
 Estudante de Análise e Desenvolvimento de Sistemas no 5º semestre na Uninove.
 Apaixonada por tecnologia e sempre em busca de novos desafios para aprimorar minhas habilidades em programação e desenvolvimento de software.
