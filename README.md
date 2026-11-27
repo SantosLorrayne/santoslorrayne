@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Lorrayne Santos
+# 👩🏻‍💻 Lorrayne Silva
 
 💻 Analista Protheus Jr. | Future QA Engineer
 
